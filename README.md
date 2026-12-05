@@ -189,7 +189,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `url` | string |  |
 | `city` | string |  |
 | `make` | string |  |
-| `year` | object |  |
+| `year` | null |  |
 | `model` | string |  |
 | `phone` | string |  |
 | `price` | integer |  |
@@ -200,7 +200,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `country` | string |  |
 | `category` | string |  |
 | `currency` | string |  |
-| `warranty` | object |  |
+| `warranty` | null |  |
 | `condition` | string |  |
 | `listing_id` | string |  |
 | `price_note` | string |  |
@@ -387,7 +387,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].url` | string |  |
 | `results[].city` | string |  |
 | `results[].make` | string |  |
-| `results[].year` | object |  |
+| `results[].year` | null |  |
 | `results[].image` | string |  |
 | `results[].model` | string |  |
 | `results[].phone` | string |  |
@@ -402,10 +402,10 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].position` | integer |  |
 | `results[].condition` | string |  |
 | `results[].listing_id` | string |  |
-| `results[].total_time` | object |  |
+| `results[].total_time` | null |  |
 | `results[].updated_at` | string |  |
 | `results[].listing_type` | string |  |
-| `results[].registration` | object |  |
+| `results[].registration` | null |  |
 | `results[].price_display` | string |  |
 | `pagination` | object |  |
 
