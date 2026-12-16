@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Trade-A-Plane Listing API](#trade-a-plane-listing-api) | `/v2/tradeaplane/listing` | 2 | Read one Trade-A-Plane aircraft listing from its URL. You get the asking price, the airframe details, and the seller. |
-| [Trade-A-Plane Search API](#trade-a-plane-search-api) | `/v2/tradeaplane/search` | 2 | Search Trade-A-Plane aircraft listings by keyword and page the results. Cards include title, price, and the listing link. |
+| [Trade-A-Plane Listing API](#trade-a-plane-listing-api) | `/v2/tradeaplane/listing` | 200 | Read one Trade-A-Plane aircraft listing from its URL. You get the asking price, the airframe details, and the seller. |
+| [Trade-A-Plane Search API](#trade-a-plane-search-api) | `/v2/tradeaplane/search` | 200 | Search Trade-A-Plane aircraft listings by keyword and page the results. Cards include title, price, and the listing link. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Trade-A-Plane aircraft listing from its URL. You get the asking price, the airframe details, and the seller.
 
-`GET | POST https://api.piloterr.com/v2/tradeaplane/listing` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tradeaplane/listing` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -216,7 +216,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Trade-A-Plane aircraft listings by keyword and page the results. Cards include title, price, and the listing link.
 
-`GET | POST https://api.piloterr.com/v2/tradeaplane/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tradeaplane/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -451,7 +451,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/tradeaplane/listing` **2**, `/v2/tradeaplane/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/tradeaplane/listing` **200**, `/v2/tradeaplane/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Trade-A-Plane API return?
 
