@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/tradeaplane/search" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=rol
+  --data-urlencode 'query=cessna 172'
